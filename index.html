@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kalkulator Miuhc</title>
+    <title>Kalkulator MiUHC Syariah</title>
     <style>
         * {
             margin: 0;
@@ -59,11 +59,15 @@
             padding: 20px;
             box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
             animation: fadeInUp 0.8s ease-out 0.3s both;
+            max-width: 100%;
+            overflow: hidden;
         }
 
         .iframe-container iframe {
             display: block;
             border-radius: 8px;
+            border: none;
+            max-width: 100%;
         }
 
         /* Sticky WhatsApp Banner */
@@ -140,20 +144,31 @@
                 padding: 10px;
             }
 
+            .iframe-container iframe {
+                width: 100%;
+                height: 600px;
+            }
+
             .sticky-banner a {
                 font-size: 0.95rem;
+            }
+        }
+
+        @media (max-width: 740px) {
+            .iframe-container iframe {
+                width: 100%;
             }
         }
     </style>
 </head>
 <body>
     <div class="header">
-        <h1>Kalkulator Miuhc</h1>
+        <h1>Kalkulator MiUHC Syariah</h1>
         <p class="subtitle">oleh <a href="https://instagram.com/petrusjakub" target="_blank" rel="noopener noreferrer">@petrusjakub</a></p>
     </div>
 
     <div class="iframe-container">
-        <iframe width="700" height="788" frameborder="0" scrolling="no" src="?wdAllowInteractivity=False&Item='Kalkulator%20MiUHC%20Syariah'!A1%3AG29&wdHideGridlines=True&wdDownloadButton=True&wdInConfigurator=True&wdInConfigurator=True"></iframe> 
+        <iframe width="700" height="788" title="Kalkulator MiUHC Syariah" src="?wdAllowInteractivity=False&Item='Kalkulator%20MiUHC%20Syariah'!A1%3AG29&wdHideGridlines=True&wdDownloadButton=True&wdInConfigurator=True"></iframe> 
     </div>
 
     <!-- Sticky WhatsApp Banner -->
